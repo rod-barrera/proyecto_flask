@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <title>Ejercicio 2</title>
+</head>
+<body>
+  <div class="card">
+    <h2>Formulario de Nombres</h2>
+    <form method="POST" novalidate>
+      <label>Nombre 1:</label>
+      <input type="text" name="nombre1" required>
+      <label>Nombre 2:</label>
+      <input type="text" name="nombre2" required>
+      <label>Nombre 3:</label>
+      <input type="text" name="nombre3" required>
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+    <a href="{{ url_for('index') }}" class="link">← Volver</a>
+  </div>
+</body>
+</html>
